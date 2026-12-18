@@ -5,6 +5,7 @@ namespace Dgm\UspsSimple;
 
 use Dgm\UspsSimple\Calc\Cache;
 use Dgm\UspsSimple\Calc\Request;
+use DateTimeImmutable;
 use Exception;
 
 
@@ -32,7 +33,9 @@ class Calc
         }
 
         $cacheKey = $request->cacheKey();
-        $rates = $this->cache->get($cacheKey);
+        // the same day for both: a quote fetched before a price change must not be stored under the next day
+        $now = new DateTimeImmutable();
+        $rates = $this->cache->get($cacheKey, $now);
         if ($rates !== null) {
             return $rates;
         }
@@ -49,7 +52,7 @@ class Calc
             }
         }
 
-        $this->cache->set($cacheKey, $rates);
+        $this->cache->set($cacheKey, $now, $rates);
 
         return $rates;
     }

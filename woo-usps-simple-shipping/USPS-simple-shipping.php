@@ -3,7 +3,7 @@
  * Plugin Name: USPS Simple Shipping for Woocommerce
  * Plugin URI: http://wordpress.org/plugins/woo-usps-simple-shipping
  * Description: The USPS Simple plugin calculates rates for domestic shipping dynamically using USPS API during checkout.
- * Version: 1.18.6
+ * Version: 1.19.0
  * Author: dangoodman
  * Requires PHP: 7.2
  * Requires at least: 4.6
