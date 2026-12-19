@@ -6,8 +6,8 @@ Requires PHP: 7.2
 Requires at least: 4.6
 Tested up to: 7.2
 WC requires at least: 5.0
-WC tested up to: 11.3
-Stable tag: 1.19.0
+WC tested up to: 11.4
+Stable tag: 1.19.1
 
 
 USPS Simple provides real-time USPS domestic rates.
@@ -59,6 +59,9 @@ Fully functional right after installation.
 
 
 == Changelog ==
+
+= 1.19.1 =
+* Tested with WooCommerce 11.4.
 
 = 1.19.0 =
 * Fix cached rates staying outdated for up to 5 days after a USPS price change.

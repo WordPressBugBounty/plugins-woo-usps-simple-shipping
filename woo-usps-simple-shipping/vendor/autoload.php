@@ -4,4 +4,4 @@
 
 require_once __DIR__ . '/composer/autoload_real.php';
 
-return Dgm_UspsSimple_Vendors_ComposerAutoloaderInitb7ae82bcd212c1cf5f8360aeabb98a55::getLoader();
+return Dgm_UspsSimple_Vendors_ComposerAutoloaderInit91121d4c59dffc44d437f69315a3b726::getLoader();
